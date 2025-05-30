@@ -8,6 +8,5 @@
 
 ## 🛠 개발 문서
 - [폴더 구조](App-Structure)
-- [Flutter 설치 및 실행](Installation)
 - [API 명세](API-Docs)
 
