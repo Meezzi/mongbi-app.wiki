@@ -8,5 +8,5 @@
 
 ## 🛠 개발 문서
 - [폴더 구조](App-Structure)
-- [API 명세](API-Docs)
+
 
