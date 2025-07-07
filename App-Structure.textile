@@ -1,0 +1,328 @@
+📦lib
+ ┣ 📂core
+ ┃ ┣ 📂analytics
+ ┃ ┃ ┗ 📜analytics_helper.dart
+ ┃ ┣ 📂constants
+ ┃ ┃ ┗ 📜mongbi_constants.dart
+ ┃ ┣ 📂exceptions
+ ┃ ┃ ┗ 📜auth_custom_exception.dart
+ ┃ ┣ 📜auth_interceptor.dart
+ ┃ ┣ 📜background_music_player.dart
+ ┃ ┣ 📜challenge_dead_line_manager.dart
+ ┃ ┣ 📜custom_transition_page.dart
+ ┃ ┣ 📜date_formatter.dart
+ ┃ ┣ 📜font.dart
+ ┃ ┣ 📜get_responsive_ratio_by_width.dart
+ ┃ ┣ 📜get_widget_info.dart
+ ┃ ┣ 📜licenses.dart
+ ┃ ┣ 📜main_scaffold.dart
+ ┃ ┣ 📜no_transition_page.dart
+ ┃ ┣ 📜remove_html_tags.dart
+ ┃ ┣ 📜route_observer.dart
+ ┃ ┣ 📜router.dart
+ ┃ ┣ 📜secure_storage_service.dart
+ ┃ ┗ 📜set_up_fcm.dart
+ ┣ 📂data
+ ┃ ┣ 📂data_sources
+ ┃ ┃ ┣ 📜account_data_source.dart
+ ┃ ┃ ┣ 📜active_challenge_data_source.dart
+ ┃ ┃ ┣ 📜alarm_data_source.dart
+ ┃ ┃ ┣ 📜apple_auth_data_source.dart
+ ┃ ┃ ┣ 📜challenge_detail_data_source.dart
+ ┃ ┃ ┣ 📜complete_challenge_data_source.dart
+ ┃ ┃ ┣ 📜dream_analysis_data_source.dart
+ ┃ ┃ ┣ 📜dream_check_data_source.dart
+ ┃ ┃ ┣ 📜dream_save_data_source.dart
+ ┃ ┃ ┣ 📜fetch_challenge_data_source.dart
+ ┃ ┃ ┣ 📜history_data_source.dart
+ ┃ ┃ ┣ 📜kakao_auth_data_source.dart
+ ┃ ┃ ┣ 📜naver_auth_data_source.dart
+ ┃ ┃ ┣ 📜nickname_setting_data_source.dart
+ ┃ ┃ ┣ 📜remote_account_data_source.dart
+ ┃ ┃ ┣ 📜remote_active_challenge_data_source.dart
+ ┃ ┃ ┣ 📜remote_alarm_data_source.dart
+ ┃ ┃ ┣ 📜remote_apple_auth_data_source.dart
+ ┃ ┃ ┣ 📜remote_challenge_detail_data_source.dart
+ ┃ ┃ ┣ 📜remote_complete_challenge_data_source.dart
+ ┃ ┃ ┣ 📜remote_dream_analysis_data_source.dart
+ ┃ ┃ ┣ 📜remote_dream_check_data_source.dart
+ ┃ ┃ ┣ 📜remote_dream_data_source.dart
+ ┃ ┃ ┣ 📜remote_fetch_challenge_data_source.dart
+ ┃ ┃ ┣ 📜remote_history_data_source.dart
+ ┃ ┃ ┣ 📜remote_kakao_auth_data_source.dart
+ ┃ ┃ ┣ 📜remote_naver_auth_data_source.dart
+ ┃ ┃ ┣ 📜remote_nickname_setting_data_source.dart
+ ┃ ┃ ┣ 📜remote_save_challenge_data_source.dart
+ ┃ ┃ ┣ 📜remote_statistics_data_source.dart
+ ┃ ┃ ┣ 📜remote_terms_data_source.dart
+ ┃ ┃ ┣ 📜remote_user_info_data_source.dart
+ ┃ ┃ ┣ 📜save_challenge_data_source.dart
+ ┃ ┃ ┣ 📜statistics_data_source.dart
+ ┃ ┃ ┣ 📜terms_data_soure.dart
+ ┃ ┃ ┗ 📜user_info_data_source.dart
+ ┃ ┣ 📂dtos
+ ┃ ┃ ┣ 📜alarm_dto.dart
+ ┃ ┃ ┣ 📜challenge_dto.dart
+ ┃ ┃ ┣ 📜dream_dto.dart
+ ┃ ┃ ┣ 📜history_dto.dart
+ ┃ ┃ ┣ 📜login_response_dto.dart
+ ┃ ┃ ┣ 📜statistics_dto.dart
+ ┃ ┃ ┣ 📜terms_aggrement_dto.dart
+ ┃ ┃ ┣ 📜terms_dto.dart
+ ┃ ┃ ┗ 📜user_dto.dart
+ ┃ ┗ 📂repositories
+ ┃ ┃ ┣ 📜remote_account_repository.dart
+ ┃ ┃ ┣ 📜remote_alarm_repository.dart
+ ┃ ┃ ┣ 📜remote_auth_repository.dart
+ ┃ ┃ ┣ 📜remote_challenge_repository.dart
+ ┃ ┃ ┣ 📜remote_dream_repository.dart
+ ┃ ┃ ┣ 📜remote_history_repository.dart
+ ┃ ┃ ┣ 📜remote_nickname_setting_repository.dart
+ ┃ ┃ ┣ 📜remote_statistics_repository.dart
+ ┃ ┃ ┣ 📜remote_terms_repository.dart
+ ┃ ┃ ┗ 📜remote_user_info_reposiotory.dart
+ ┣ 📂domain
+ ┃ ┣ 📂entities
+ ┃ ┃ ┣ 📜alarm.dart
+ ┃ ┃ ┣ 📜challenge.dart
+ ┃ ┃ ┣ 📜dream.dart
+ ┃ ┃ ┣ 📜history.dart
+ ┃ ┃ ┣ 📜statistics.dart
+ ┃ ┃ ┣ 📜terms.dart
+ ┃ ┃ ┗ 📜user.dart
+ ┃ ┣ 📂repositories
+ ┃ ┃ ┣ 📜account_repository.dart
+ ┃ ┃ ┣ 📜alarm_repository.dart
+ ┃ ┃ ┣ 📜auth_repository.dart
+ ┃ ┃ ┣ 📜challenge_repository.dart
+ ┃ ┃ ┣ 📜dream_repository.dart
+ ┃ ┃ ┣ 📜history_repository.dart
+ ┃ ┃ ┣ 📜nickname_repository.dart
+ ┃ ┃ ┣ 📜statistics_repository.dart
+ ┃ ┃ ┣ 📜terms_repository.dart
+ ┃ ┃ ┗ 📜user_info_repository.dart
+ ┃ ┗ 📂use_cases
+ ┃ ┃ ┣ 📜agree_to_terms_usecase.dart
+ ┃ ┃ ┣ 📜analyze_and_save_dream_use_case.dart
+ ┃ ┃ ┣ 📜analyze_dream_use_case.dart
+ ┃ ┃ ┣ 📜can_write_dream_today_use_case.dart
+ ┃ ┃ ┣ 📜complete_challenge_use_case.dart
+ ┃ ┃ ┣ 📜fetch_active_challenge_use_case.dart
+ ┃ ┃ ┣ 📜fetch_alarms_use_case.dart
+ ┃ ┃ ┣ 📜fetch_challenge_use_case.dart
+ ┃ ┃ ┣ 📜fetch_month_statistics_use_case.dart
+ ┃ ┃ ┣ 📜fetch_terms_use_case.dart
+ ┃ ┃ ┣ 📜fetch_user_dreams_history_use_case.dart
+ ┃ ┃ ┣ 📜fetch_year_statistics_use_case.dart
+ ┃ ┃ ┣ 📜get_user_info_use_case.dart
+ ┃ ┃ ┣ 📜login_with_apple.dart
+ ┃ ┃ ┣ 📜login_with_kakao.dart
+ ┃ ┃ ┣ 📜login_with_naver.dart
+ ┃ ┃ ┣ 📜nickname_setting_use_case.dart
+ ┃ ┃ ┣ 📜remove_account_use_case.dart
+ ┃ ┃ ┣ 📜save_challenge_use_case.dart
+ ┃ ┃ ┣ 📜save_dream_use_case.dart
+ ┃ ┃ ┗ 📜update_is_read_status_use_case.dart
+ ┣ 📂presentation
+ ┃ ┣ 📂alarm
+ ┃ ┃ ┣ 📂models
+ ┃ ┃ ┃ ┗ 📜alarm_model.dart
+ ┃ ┃ ┣ 📂view_models
+ ┃ ┃ ┃ ┗ 📜alarm_view_model.dart
+ ┃ ┃ ┣ 📂widgets
+ ┃ ┃ ┃ ┣ 📜alarm_app_bar.dart
+ ┃ ┃ ┃ ┣ 📜alarm_body.dart
+ ┃ ┃ ┃ ┣ 📜alarm_item.dart
+ ┃ ┃ ┃ ┣ 📜alarm_type.dart
+ ┃ ┃ ┃ ┗ 📜delete_modal.dart
+ ┃ ┃ ┗ 📜alarm_page.dart
+ ┃ ┣ 📂auth
+ ┃ ┃ ┣ 📂viewmodels
+ ┃ ┃ ┃ ┗ 📜auth_view_model.dart
+ ┃ ┃ ┣ 📂widgets
+ ┃ ┃ ┃ ┣ 📜apple_login_button_widget.dart
+ ┃ ┃ ┃ ┣ 📜kakao_login_button_widget.dart
+ ┃ ┃ ┃ ┣ 📜last_login_state_weiget.dart
+ ┃ ┃ ┃ ┣ 📜mongbi_image_widget.dart
+ ┃ ┃ ┃ ┣ 📜naver_login_button_widget.dart
+ ┃ ┃ ┃ ┗ 📜text_widgets.dart
+ ┃ ┃ ┗ 📜social_login_page.dart
+ ┃ ┣ 📂challenge
+ ┃ ┃ ┣ 📂view_models
+ ┃ ┃ ┃ ┗ 📜challenge_view_model.dart
+ ┃ ┃ ┣ 📂widgets
+ ┃ ┃ ┃ ┣ 📜challenge_container.dart
+ ┃ ┃ ┃ ┣ 📜challenge_intro_mongbi_message_view.dart
+ ┃ ┃ ┃ ┗ 📜mongbi_dialog.dart
+ ┃ ┃ ┣ 📜challenge_intro_page.dart
+ ┃ ┃ ┗ 📜challenge_page.dart
+ ┃ ┣ 📂common
+ ┃ ┃ ┣ 📜action_button_row.dart
+ ┃ ┃ ┣ 📜button_type.dart
+ ┃ ┃ ┣ 📜custom_snack_bar.dart
+ ┃ ┃ ┣ 📜filled_button_widget.dart
+ ┃ ┃ ┣ 📜floating_animation_widget.dart
+ ┃ ┃ ┣ 📜ghost_button_widget.dart
+ ┃ ┃ ┗ 📜touch_scale_widget.dart
+ ┃ ┣ 📂dream
+ ┃ ┃ ┣ 📂models
+ ┃ ┃ ┃ ┣ 📜dream_interpretation_state.dart
+ ┃ ┃ ┃ ┗ 📜dream_write_state.dart
+ ┃ ┃ ┣ 📂view_models
+ ┃ ┃ ┃ ┣ 📜dream_interpretation_view_model.dart
+ ┃ ┃ ┃ ┗ 📜dream_write_view_model.dart
+ ┃ ┃ ┣ 📂widgets
+ ┃ ┃ ┃ ┣ 📜custom_button.dart
+ ┃ ┃ ┃ ┣ 📜dream_content_input.dart
+ ┃ ┃ ┃ ┣ 📜dream_section_card.dart
+ ┃ ┃ ┃ ┣ 📜mongbi_comment_card.dart
+ ┃ ┃ ┃ ┗ 📜mood_selection_row.dart
+ ┃ ┃ ┣ 📜dream_analysis_loading_page.dart
+ ┃ ┃ ┣ 📜dream_analysis_result_page.dart
+ ┃ ┃ ┣ 📜dream_interpretation_page.dart
+ ┃ ┃ ┣ 📜dream_intro_page.dart
+ ┃ ┃ ┗ 📜dream_write_page.dart
+ ┃ ┣ 📂history
+ ┃ ┃ ┣ 📂history_key
+ ┃ ┃ ┃ ┗ 📜history_key.dart
+ ┃ ┃ ┣ 📂models
+ ┃ ┃ ┃ ┗ 📜calendar_model.dart
+ ┃ ┃ ┣ 📂view_models
+ ┃ ┃ ┃ ┣ 📜calendar_view_model.dart
+ ┃ ┃ ┃ ┗ 📜history_view_model.dart
+ ┃ ┃ ┣ 📂widgets
+ ┃ ┃ ┃ ┣ 📜calendar.dart
+ ┃ ┃ ┃ ┣ 📜calendar_bottom_sheet.dart
+ ┃ ┃ ┃ ┣ 📜calendar_bottom_sheet_month_selector.dart
+ ┃ ┃ ┃ ┣ 📜calendar_bottom_sheet_year_selector.dart
+ ┃ ┃ ┃ ┣ 📜calendar_cell.dart
+ ┃ ┃ ┃ ┣ 📜calendar_change_button.dart
+ ┃ ┃ ┃ ┣ 📜history_app_bar.dart
+ ┃ ┃ ┃ ┣ 📜history_body.dart
+ ┃ ┃ ┃ ┣ 📜history_item.dart
+ ┃ ┃ ┃ ┣ 📜history_list.dart
+ ┃ ┃ ┃ ┣ 📜history_notice.dart
+ ┃ ┃ ┃ ┗ 📜measure_size.dart
+ ┃ ┃ ┣ 📜.gitkeep
+ ┃ ┃ ┗ 📜history_page.dart
+ ┃ ┣ 📂home
+ ┃ ┃ ┣ 📂models
+ ┃ ┃ ┃ ┗ 📜home_state.dart
+ ┃ ┃ ┣ 📂view_models
+ ┃ ┃ ┃ ┗ 📜home_view_model.dart
+ ┃ ┃ ┣ 📂widgets
+ ┃ ┃ ┃ ┣ 📜challenge_card.dart
+ ┃ ┃ ┃ ┣ 📜completion_bottom_sheet.dart
+ ┃ ┃ ┃ ┣ 📜give_up_confirm_bottom_sheet.dart
+ ┃ ┃ ┃ ┗ 📜speech_bubble.dart
+ ┃ ┃ ┗ 📜home_page.dart
+ ┃ ┣ 📂onboarding
+ ┃ ┃ ┣ 📂data
+ ┃ ┃ ┃ ┗ 📜onboarding_data.dart
+ ┃ ┃ ┣ 📂widgets
+ ┃ ┃ ┃ ┣ 📜onbording_exit_button_widget.dart
+ ┃ ┃ ┃ ┣ 📜onbording_exit_image_widget.dart
+ ┃ ┃ ┃ ┣ 📜onbording_exit_text_widget.dart
+ ┃ ┃ ┃ ┣ 📜onbording_image_widget.dart
+ ┃ ┃ ┃ ┣ 📜onbording_indicator_widget.dart
+ ┃ ┃ ┃ ┣ 📜onbording_skip_button_widget.dart
+ ┃ ┃ ┃ ┗ 📜onbording_text_widget.dart
+ ┃ ┃ ┣ 📜onbording_exit_page.dart
+ ┃ ┃ ┗ 📜onbording_page.dart
+ ┃ ┣ 📂remind
+ ┃ ┃ ┣ 📂view_model
+ ┃ ┃ ┃ ┗ 📜remind_time_setting_view_model.dart
+ ┃ ┃ ┣ 📂widgets
+ ┃ ┃ ┃ ┣ 📜remind_time_setting_button_widget.dart
+ ┃ ┃ ┃ ┣ 📜remind_time_setting_image_widget.dart
+ ┃ ┃ ┃ ┣ 📜remind_time_setting_text_widget.dart
+ ┃ ┃ ┃ ┣ 📜remind_time_setting_widget.dart
+ ┃ ┃ ┃ ┗ 📜remoind_time_time_setting_button.widget.dart
+ ┃ ┃ ┣ 📜remind_time_setting_page.dart
+ ┃ ┃ ┗ 📜remind_time_time_setting_page.dart
+ ┃ ┣ 📂setting
+ ┃ ┃ ┣ 📂models
+ ┃ ┃ ┃ ┣ 📜alarm_setting_state.dart
+ ┃ ┃ ┃ ┗ 📜bgm_state.dart
+ ┃ ┃ ┣ 📂view_models
+ ┃ ┃ ┃ ┣ 📜alarm_setting_view_model.dart
+ ┃ ┃ ┃ ┗ 📜nickname_setting_view_model.dart
+ ┃ ┃ ┣ 📂widgets
+ ┃ ┃ ┃ ┣ 📜logout_account_modal.dart
+ ┃ ┃ ┃ ┣ 📜logout_confirm_dialog.dart
+ ┃ ┃ ┃ ┣ 📜nickname_submit_button.dart
+ ┃ ┃ ┃ ┣ 📜nickname_text_field.dart
+ ┃ ┃ ┃ ┣ 📜nickname_title.dart
+ ┃ ┃ ┃ ┣ 📜open_source_license_page.dart
+ ┃ ┃ ┃ ┣ 📜remove_accont_modal.dart
+ ┃ ┃ ┃ ┣ 📜setting_rounded_list_tile_item.dart
+ ┃ ┃ ┃ ┣ 📜setting_section_card.dart
+ ┃ ┃ ┃ ┣ 📜setting_toggle_switch.dart
+ ┃ ┃ ┃ ┗ 📜setting_user_info_header.dart
+ ┃ ┃ ┣ 📜alarm_setting_page.dart
+ ┃ ┃ ┣ 📜nickname_input_page.dart
+ ┃ ┃ ┣ 📜profile_setting_page.dart
+ ┃ ┃ ┗ 📜setting_page.dart
+ ┃ ┣ 📂splash
+ ┃ ┃ ┣ 📂view_models
+ ┃ ┃ ┃ ┣ 📜splash_state.dart
+ ┃ ┃ ┃ ┣ 📜splash_status.dart
+ ┃ ┃ ┃ ┗ 📜splash_view_model.dart
+ ┃ ┃ ┗ 📜splash_page.dart
+ ┃ ┣ 📂statistics
+ ┃ ┃ ┣ 📂models
+ ┃ ┃ ┃ ┣ 📜picker_model.dart
+ ┃ ┃ ┃ ┗ 📜statistics_model.dart
+ ┃ ┃ ┣ 📂statistics_key
+ ┃ ┃ ┃ ┗ 📜statistics_key.dart
+ ┃ ┃ ┣ 📂view_models
+ ┃ ┃ ┃ ┣ 📜picker_view_model.dart
+ ┃ ┃ ┃ ┗ 📜statistics_view_model.dart
+ ┃ ┃ ┣ 📂widgets
+ ┃ ┃ ┃ ┣ 📜common_box.dart
+ ┃ ┃ ┃ ┣ 📜custom_fl_dot_painter.dart
+ ┃ ┃ ┃ ┣ 📜custom_snack_bar.dart
+ ┃ ┃ ┃ ┣ 📜dream_frequency_card.dart
+ ┃ ┃ ┃ ┣ 📜dream_mood_distribution.dart
+ ┃ ┃ ┃ ┣ 📜dream_mood_distribution_percent.dart
+ ┃ ┃ ┃ ┣ 📜dream_mood_distribution_pie_chart.dart
+ ┃ ┃ ┃ ┣ 📜dream_type_mood_state.dart
+ ┃ ┃ ┃ ┣ 📜dream_type_mood_state_row.dart
+ ┃ ┃ ┃ ┣ 📜gift_frequency_card.dart
+ ┃ ┃ ┃ ┣ 📜month_statistics.dart
+ ┃ ┃ ┃ ┣ 📜month_year_picker.dart
+ ┃ ┃ ┃ ┣ 📜month_year_picker_button.dart
+ ┃ ┃ ┃ ┣ 📜mood_state_info_modal.dart
+ ┃ ┃ ┃ ┣ 📜psychology_keyword_chart.dart
+ ┃ ┃ ┃ ┣ 📜tab_bar_title.dart
+ ┃ ┃ ┃ ┗ 📜year_statistics.dart
+ ┃ ┃ ┗ 📜statistics_page.dart
+ ┃ ┗ 📂terms
+ ┃ ┃ ┣ 📂viewmodels
+ ┃ ┃ ┃ ┣ 📜terms_state.dart
+ ┃ ┃ ┃ ┗ 📜terms_viewmodels.dart
+ ┃ ┃ ┣ 📂widgets
+ ┃ ┃ ┃ ┣ 📜terms_bottom_sheet_layout_widget.dart
+ ┃ ┃ ┃ ┣ 📜terms_button_widget.dart
+ ┃ ┃ ┃ ┣ 📜terms_checkbox_widget.dart
+ ┃ ┃ ┃ ┣ 📜terms_custom_checkbox.widget.dart
+ ┃ ┃ ┃ ┗ 📜terms_text_widget.dart
+ ┃ ┃ ┗ 📜terms_inner_page.dart
+ ┣ 📂providers
+ ┃ ┣ 📜account_provider.dart
+ ┃ ┣ 📜alarm_provider.dart
+ ┃ ┣ 📜auth_provider.dart
+ ┃ ┣ 📜background_music_provider.dart
+ ┃ ┣ 📜challenge_provider.dart
+ ┃ ┣ 📜core_providers.dart
+ ┃ ┣ 📜dream_provider.dart
+ ┃ ┣ 📜history_provider.dart
+ ┃ ┣ 📜last_login_provider.dart
+ ┃ ┣ 📜nickname_provider.dart
+ ┃ ┣ 📜setting_provider.dart
+ ┃ ┣ 📜statistics_provider.dart
+ ┃ ┣ 📜terms_provider.dart
+ ┃ ┗ 📜user_info_provider.dart
+ ┣ 📜firebase_options.dart
+ ┣ 📜firebase_optiopns.dart
+ ┗ 📜main.dart
