@@ -18,6 +18,7 @@
 ## 📚 문서 바로가기
 
 [📅 데일리 스크럼 보기](Daily-Scrum)
+[📁 폴더 구조 보기](Daily-Scrum)
 
 <br>
 <br>
