@@ -5,6 +5,7 @@
   - [Week 1](Week-1-Daily-Scrum)
   - [Week 2](Week-2-Daily-Scrum)
   - [Week 3](Week-3-Daily-Scrum)
+  - [Week 4](Week-4-Daily-Scrum)
 
 ## 🛠 개발 문서
 - [폴더 구조](App-Structure)
