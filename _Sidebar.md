@@ -8,5 +8,6 @@
 
 ## 🛠 개발 문서
 - [폴더 구조](App-Structure)
+- [기능 명세서](Feature-Specification)
 
 
